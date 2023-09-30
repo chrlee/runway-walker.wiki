@@ -1,0 +1,1 @@
+Welcome to Runway Walker, an open source web application for the research and curation of runway looks through time. This wiki will be mainly used to host documentation related to the project.
